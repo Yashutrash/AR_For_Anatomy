@@ -15,11 +15,32 @@ EditorBuildSettings:
     path: Assets/Scenes/Body_Parts/Brain.unity
     guid: c660b33a491bc524fb63bd7ce3e8a46d
   - enabled: 1
-    path: Assets/Scenes/Body_Parts/Gastrointestinal.unity
-    guid: b9992a15109ca8649ac385095f1f46b2
+    path: Assets/Scenes/Body_Parts/Heart.unity
+    guid: ef65bb3bc077a174d98e8d954620fb94
   - enabled: 1
     path: Assets/Scenes/Body_Parts/Kidney.unity
     guid: 10311fbd31ac3a542a0ec254034ab745
+  - enabled: 1
+    path: Assets/Scenes/Body_Parts/Lungs.unity
+    guid: 1e01083b6843d1147a29cfad5c5706e0
+  - enabled: 1
+    path: Assets/Scenes/Body_Parts/Eye.unity
+    guid: 87be87841bf8bf64488f608d8a7a19e8
+  - enabled: 1
+    path: Assets/Scenes/Vuforia_Skull.unity
+    guid: af2e1a34e78fda344ac088b14d7712db
+  - enabled: 1
+    path: Assets/Scenes/Vuforia_Heart1.unity
+    guid: f6e1dec2a5dddac46a323ceb306c536f
+  - enabled: 1
+    path: Assets/Scenes/Vuforia_Kidney.unity
+    guid: 90d199b594954184fa149e2ca5ccd4b3
+  - enabled: 1
+    path: Assets/Scenes/Vuforia_Lung.unity
+    guid: 03be5dbebf971c34aa0a4be49fd67c0d
+  - enabled: 1
+    path: Assets/Scenes/Vuforia_Brain.unity
+    guid: 6e6499be70cde7b41b06f9a74fee7b3e
   m_configObjects:
     UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 6699171a32414a243beb136ca4ef89d4, type: 2}
     com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 0ee145099e362364bb4db3ee36a4193d, type: 2}
